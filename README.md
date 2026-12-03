@@ -9,7 +9,7 @@
   <a href="https://ghfind.com/u/frain1219?ref=badge">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/frain1219?theme=dark&lang=zh" />
-      <img src="https://ghfind.com/api/card/mini/frain1219?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="460" />
+      <img src="https://ghfind.com/api/card/mini/frain1219?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="100%" />
     </picture>
   </a>
 </p>
