@@ -24,7 +24,7 @@ jobs:
           max_post_count: 5
           comment_tag_name: "BLOG-POSTS"
           template: "$newline- [$title]($url) · $date"
-          date_format: "%Y-%m-%d"
+          date_format: "yyyy-mm-dd"
           commit_message: "docs: update latest blog posts [skip ci]"
           committer_username: "github-actions[bot]"
           committer_email: "github-actions[bot]@users.noreply.github.com"
