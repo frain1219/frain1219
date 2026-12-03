@@ -1,0 +1,30 @@
+name: Update latest blog posts
+
+on:
+  schedule:
+    # 每天 UTC 0 点运行（北京时间 08:00）
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    name: Update README with latest blog posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update README with latest posts from frain1219.com
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://frain1219.com/rss.xml"
+          max_post_count: 5
+          comment_tag_name: "BLOG-POSTS"
+          template: "$newline- [$title]($url) · $date"
+          date_format: "%Y-%m-%d"
+          commit_message: "docs: update latest blog posts [skip ci]"
+          committer_username: "github-actions[bot]"
+          committer_email: "github-actions[bot]@users.noreply.github.com"
