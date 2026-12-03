@@ -16,9 +16,9 @@
 <!-- ============ 数据统计 & 语言分布 ============ -->
 <div align="center">
   <a href="https://github.com/frain1219">
-    <img height="170em" src="https://github-readme-stats.vercel.app/api?username=frain1219&show_icons=true&hide_border=true&bg_color=FAF7F2&title_color=3D3929&text_color=5A5548&icon_color=D97757&ring_color=D97757&include_all_commits=true&count_private=true" alt="frain1219's GitHub stats" />
+    <img height="170em" src="https://github-stats-extended.vercel.app/api?username=frain1219&show_icons=true&hide_border=true&bg_color=FAF7F2&title_color=3D3929&text_color=5A5548&icon_color=D97757&ring_color=D97757&include_all_commits=true&count_private=true" alt="frain1219's GitHub stats" />
   </a>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=frain1219&layout=compact&hide_border=true&bg_color=FAF7F2&title_color=3D3929&text_color=5A5548&icon_color=D97757&langs_count=8" alt="frain1219's most used languages" />
+  <img height="170em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=frain1219&layout=compact&hide_border=true&bg_color=FAF7F2&title_color=3D3929&text_color=5A5548&icon_color=D97757&langs_count=8" alt="frain1219's most used languages" />
 </div>
 
 <!-- ============ 贪吃蛇动画 ============ -->
