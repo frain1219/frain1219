@@ -1,52 +1,18 @@
-<h1 align="center">你好，我是 小Y 👋</h1>
 
-<p align="center">
-  <b>全栈开发</b> · <b>硬件折腾</b> · <b>生活随笔</b>
+
+<p align="left">
+  <img src="./terminal.svg" alt="terminal hello world" width="100%" />
 </p>
 
+<!-- ============ GitHub Roast 评分卡 ============ -->
 <p align="center">
-  <a href="https://frain1219.com">
-    <img alt="Blog" src="https://img.shields.io/badge/Blog-frain1219.com-D97757?style=for-the-badge&logo=rss&logoColor=white" />
-  </a>
-  <a href="https://github.com/frain1219">
-    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-frain1219-3D3929?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://ghfind.com/u/frain1219?ref=badge">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/frain1219?theme=dark&lang=zh" />
+      <img src="https://ghfind.com/api/card/mini/frain1219?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="340" />
+    </picture>
   </a>
 </p>
-
-<!-- ============ 评分卡 + 技术栈徽章墙（并排） ============ -->
-<table align="center">
-  <tr>
-    <td align="center" valign="middle">
-      <a href="https://ghfind.com/u/frain1219?ref=badge">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/frain1219?theme=dark&lang=zh" />
-          <img src="https://ghfind.com/api/card/mini/frain1219?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="340" />
-        </picture>
-      </a>
-    </td>
-    <td align="center" valign="middle">
-      <p><b>后端 · Backend</b></p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-D97757?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-        <img src="https://img.shields.io/badge/Spring%20Boot-D97757?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/Spring%20Cloud-D97757?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Cloud" />
-      </p>
-      <p><b>硬件 / 嵌入式 · Hardware</b></p>
-      <p>
-        <img src="https://img.shields.io/badge/Raspberry%20Pi-D97757?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-        <img src="https://img.shields.io/badge/Arduino-D97757?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-        <img src="https://img.shields.io/badge/ESP32-D97757?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-      </p>
-      <p><b>数据库 / DevOps</b></p>
-      <p>
-        <img src="https://img.shields.io/badge/MySQL-D97757?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/Redis-D97757?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-        <img src="https://img.shields.io/badge/Docker-D97757?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/Linux-D97757?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-      </p>
-    </td>
-  </tr>
-</table>
 
 <!-- ============ 贪吃蛇动画 ============ -->
 <p align="center">
@@ -60,11 +26,12 @@
 <h2 align="center">📝 最新博客文章</h2>
 
 <!-- BLOG-POSTS:START -->
-- [夕照庭园之影｜爱蜜莉雅COS](https://frain1219.com/posts/cosplay/emilia-garden-cosplay/) · 2026-10-24
-- [雨落白鹭之庭｜神里绫华COS](https://frain1219.com/posts/cosplay/ayaka-olympic-cosplay/) · 2026-07-24
-- [产品脑洞｜卡哇租衣：让吃灰的COS服帮你赚钱——面向自拍馆的共享租衣平台原型设计](https://frain1219.com/posts/ideas/kawaii-cosplay-rental/) · 2026-07-23
-- [毕业设计归档：基于Spring Cloud的视频审阅平台从上线到开源的完整复盘](https://frain1219.com/posts/projects/video-review-platform/) · 2026-06-06
-- [冬日晴隙｜日系胶片JK写真](https://frain1219.com/posts/cosplay/huaxi-film-jk-photography/) · 2025-11-25<!-- BLOG-POSTS:END -->
+- [夕照庭园之影｜爱蜜莉雅COS](https://frain1219.com/posts/cosplay/emilia-garden-cosplay/) · %Y-%10-%24
+- [雨落白鹭之庭｜神里绫华COS](https://frain1219.com/posts/cosplay/ayaka-olympic-cosplay/) · %Y-%7-%24
+- [产品脑洞｜卡哇租衣：让吃灰的COS服帮你赚钱——面向自拍馆的共享租衣平台原型设计](https://frain1219.com/posts/ideas/kawaii-cosplay-rental/) · %Y-%7-%23
+- [毕业设计归档：基于Spring Cloud的视频审阅平台从上线到开源的完整复盘](https://frain1219.com/posts/projects/video-review-platform/) · %Y-%6-%6
+- [冬日晴隙｜日系胶片JK写真](https://frain1219.com/posts/cosplay/huaxi-film-jk-photography/) · %Y-%11-%25
+<!-- BLOG-POSTS:END -->
 
 <p align="center">
   <a href="https://frain1219.com">查看更多 → 小Y的数字花园</a>
