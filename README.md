@@ -26,12 +26,11 @@
 <h2 align="center">📝 最新博客文章</h2>
 
 <!-- BLOG-POSTS:START -->
-- [夕照庭园之影｜爱蜜莉雅COS](https://frain1219.com/posts/cosplay/emilia-garden-cosplay/) · %Y-%10-%24
-- [雨落白鹭之庭｜神里绫华COS](https://frain1219.com/posts/cosplay/ayaka-olympic-cosplay/) · %Y-%7-%24
-- [产品脑洞｜卡哇租衣：让吃灰的COS服帮你赚钱——面向自拍馆的共享租衣平台原型设计](https://frain1219.com/posts/ideas/kawaii-cosplay-rental/) · %Y-%7-%23
-- [毕业设计归档：基于Spring Cloud的视频审阅平台从上线到开源的完整复盘](https://frain1219.com/posts/projects/video-review-platform/) · %Y-%6-%6
-- [冬日晴隙｜日系胶片JK写真](https://frain1219.com/posts/cosplay/huaxi-film-jk-photography/) · %Y-%11-%25
-<!-- BLOG-POSTS:END -->
+- [夕照庭园之影｜爱蜜莉雅COS](https://frain1219.com/posts/cosplay/emilia-garden-cosplay/) · 2026-10-24
+- [雨落白鹭之庭｜神里绫华COS](https://frain1219.com/posts/cosplay/ayaka-olympic-cosplay/) · 2026-07-24
+- [产品脑洞｜卡哇租衣：让吃灰的COS服帮你赚钱——面向自拍馆的共享租衣平台原型设计](https://frain1219.com/posts/ideas/kawaii-cosplay-rental/) · 2026-07-23
+- [毕业设计归档：基于Spring Cloud的视频审阅平台从上线到开源的完整复盘](https://frain1219.com/posts/projects/video-review-platform/) · 2026-06-06
+- [冬日晴隙｜日系胶片JK写真](https://frain1219.com/posts/cosplay/huaxi-film-jk-photography/) · 2025-11-25<!-- BLOG-POSTS:END -->
 
 <p align="center">
   <a href="https://frain1219.com">查看更多 → 小Y的数字花园</a>
